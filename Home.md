@@ -1,1 +1,1 @@
-Welcome to the Maxxor.PCL wiki!
+[MxResult] (https://github.com/Maxxor-Business-Solutions/Maxxor.PCL/wiki/MxResult)
